@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://attirecards.com/sitemap.xml

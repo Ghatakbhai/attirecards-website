@@ -1,11 +1,15 @@
-# attirecards.com – Cricket League Legends
+# attirecards.com: ATTIRE Cards website
 
-Website for the QR codes printed on the Cricket League Legends box.
+The website for Cricket League Legends, and the pages behind the QR codes printed on the box.
 
-| QR code | Address | Opens |
-|---|---|---|
-| QR 1 | https://attirecards.com/rules | Rulebook |
-| QR 2 | https://attirecards.com/score | Score tracker |
+| Address | Opens |
+|---|---|
+| https://attirecards.com | Home page |
+| https://attirecards.com/rules | Rulebook, **QR code 1 on the box** |
+| https://attirecards.com/score | Score tracker, **QR code 2 on the box** |
 
-Do not rename or delete the `rules` and `score` folders or the `CNAME` file: the printed QR codes depend on them.
-To update the app, replace `index.html` in all three places (root, `rules/`, `score/`) with the new version.
+**Never rename or delete** the folders `rules` and `score` or the files `CNAME` and `.nojekyll`: the printed QR codes and the domain depend on them.
+
+- The checkout link goes into `buy.js`. While it is empty, Buy shows "Orders open soon".
+- The files in `a/` are built and compressed. Do not edit them here; change the source package and build again.
+- To update the score tracker, replace `index.html` in `rules/` and in `score/`. The home page is a separate file.
