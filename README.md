@@ -12,4 +12,4 @@ The website for Cricket League Legends, and the pages behind the QR codes printe
 
 - The checkout link goes into `buy.js`. While it is empty, Buy shows "Orders open soon".
 - The files in `a/` are built and compressed. Do not edit them here; change the source package and build again.
-- To update the score tracker, replace `index.html` in `rules/` and in `score/`. The home page is a separate file.
+- The score tracker and rulebook live in `play/` (plain files, no build needed to read them). `rules/index.html` and `score/index.html` are made by `node build.mjs <version>` from the source package: raise the version number at every change. The same `play`, `rules` and `score` folders are used on app.attirecards.com.
